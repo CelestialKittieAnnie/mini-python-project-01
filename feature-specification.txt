@@ -1,0 +1,12 @@
+This file willl hold the four part feature spefification for my mini-pygame project that grows and splices flowers while
+also using unusual weather effects. 
+
+Inputs:
+  User UI Events: 
+    Pygame mouse clicks on UI button rectangles (`Plant`, `Splice`, `Advance Day`, `Reset`) and garden grid plot rectangles.
+  Catalogs & State: 
+    Master `flower_seeds` dictionary catalog, player `inventory` list, active `garden` plot list, and `weather` state.
+  Visual Assets: 
+    A centralized dictionary mapping plant names/states to image file paths or programmatic fallback surfaces 
+    (to prevent crashes if `.png` image files are missing during testing).
+
