@@ -29,3 +29,12 @@ Constraints:
     Image loading must use safe fallback rectangles so missing image files never halt the game loop.
   Defensive Access: 
     Dictionary queries use `.get()` with safe defaults to eliminate `KeyError` crashes.
+
+Edge Cases:
+  Splicing strings of length<2 where random division could yield empty string slices.
+  
+  Clicking outside active garden beds or clicking empty inventory slots.
+  
+  Attempting to splice without at least two parent plants available.
+  
+  Preventing redundant mutation prefix stacking (e.g., stopping 'Neon Neon Rose').
