@@ -10,3 +10,11 @@ Inputs:
     A centralized dictionary mapping plant names/states to image file paths or programmatic fallback surfaces 
     (to prevent crashes if `.png` image files are missing during testing).
 
+Outputs:
+  Rendered Pygame Frame: 
+    60 FPS graphical surface drawn to the Mac display window containing status headers, interactive garden beds, inventory 
+    drawers, and action buttons.
+  Generated Hybrids: 
+    Spliced and mutated plants with blended attributes, dynamic names, and calculated growth speeds.
+  Harvest &a Inventory Data: 
+    Updated quantities and mutated attributes saved in the player's runtime state.
