@@ -18,3 +18,14 @@ Outputs:
     Spliced and mutated plants with blended attributes, dynamic names, and calculated growth speeds.
   Harvest &a Inventory Data: 
     Updated quantities and mutated attributes saved in the player's runtime state.
+
+Constraints:
+  Strict Separation of Concerns (SRP): 
+    Mathematical and genetic helpers must remain completely **pure**—taking inputs and returning new data without calling UI 
+    drawing functions, `print()`, or event loops.
+  Decoupled Rendering:
+    The drawing engine reads from game state dictionaries but never alters simulation rules directly.
+  Asset Fault Tolerance: 
+    Image loading must use safe fallback rectangles so missing image files never halt the game loop.
+  Defensive Access: 
+    Dictionary queries use `.get()` with safe defaults to eliminate `KeyError` crashes.
