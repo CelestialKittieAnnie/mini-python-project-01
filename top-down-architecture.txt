@@ -3,3 +3,5 @@
                                 (Pygame Window, Master Clock, Event Pump, App Loop Spine)
                                                         │
                   ┌────────────────────────┬────────────┴───────────┬────────────────────────┐
+                  │                        │                        │                        │
+ [ Level 2: Engine Subsystems ] [ Level 2: UI Manager ] [ Level 2: Asset Engine ] [ Level 2: Garden State ]
