@@ -8,6 +8,6 @@
    - advance_day_cycle()          - draw_garden_grid()    - load_image_asset()      - plant_seed()
    - splice_plants()              - draw_button()         - get_plant_surface()     - harvest_crop()
    - mutate_plant()               - draw_header_bar()     - ASSET_MAP dictionary    - check_plot_click()
-                 |                         |                        |                         |
-                 |                         |                        |                         |
-                 
+                  |                        |                        |                         |
+                  |                        |                        |                         |
+                  
